@@ -1,0 +1,337 @@
+
+        <!DOCTYPE html>
+        <html lang="pt-BR">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Newsletter - Ecossistema de Startups LATAM</title>
+            <style>
+                body {
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    line-height: 1.6;
+                    color: #333;
+                    max-width: 800px;
+                    margin: 0 auto;
+                    padding: 20px;
+                    background-color: #f8f9fa;
+                }
+                .header {
+                    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                    color: white;
+                    padding: 30px;
+                    border-radius: 10px;
+                    text-align: center;
+                    margin-bottom: 30px;
+                }
+                .header h1 {
+                    margin: 0;
+                    font-size: 2.5em;
+                    font-weight: 300;
+                }
+                .header p {
+                    margin: 10px 0 0 0;
+                    opacity: 0.9;
+                }
+                .section {
+                    background: white;
+                    padding: 25px;
+                    margin-bottom: 20px;
+                    border-radius: 8px;
+                    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+                }
+                .section h2 {
+                    color: #667eea;
+                    border-bottom: 2px solid #667eea;
+                    padding-bottom: 10px;
+                    margin-top: 0;
+                }
+                .stats-grid {
+                    display: grid;
+                    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                    gap: 15px;
+                    margin: 20px 0;
+                }
+                .stat-card {
+                    background: #f8f9fa;
+                    padding: 15px;
+                    border-radius: 8px;
+                    text-align: center;
+                    border-left: 4px solid #667eea;
+                }
+                .stat-number {
+                    font-size: 2em;
+                    font-weight: bold;
+                    color: #667eea;
+                }
+                .stat-label {
+                    font-size: 0.9em;
+                    color: #666;
+                    margin-top: 5px;
+                }
+                .startup-list {
+                    list-style: none;
+                    padding: 0;
+                }
+                .startup-item {
+                    background: #f8f9fa;
+                    padding: 15px;
+                    margin: 10px 0;
+                    border-radius: 6px;
+                    border-left: 4px solid #28a745;
+                }
+                .startup-name {
+                    font-weight: bold;
+                    color: #333;
+                    font-size: 1.1em;
+                }
+                .startup-details {
+                    color: #666;
+                    font-size: 0.9em;
+                    margin-top: 5px;
+                }
+                .removed-startup {
+                    border-left-color: #dc3545;
+                }
+                .changed-startup {
+                    border-left-color: #ffc107;
+                }
+                .change-item {
+                    background: #fff3cd;
+                    padding: 10px;
+                    margin: 5px 0;
+                    border-radius: 4px;
+                    border-left: 3px solid #ffc107;
+                }
+                .change-field {
+                    font-weight: bold;
+                    color: #856404;
+                }
+                .sector-vc-grid {
+                    display: grid;
+                    grid-template-columns: 1fr 1fr;
+                    gap: 20px;
+                }
+                .analysis-item {
+                    background: #e9ecef;
+                    padding: 10px;
+                    margin: 5px 0;
+                    border-radius: 4px;
+                }
+                .positive-change {
+                    color: #28a745;
+                    font-weight: bold;
+                }
+                .negative-change {
+                    color: #dc3545;
+                    font-weight: bold;
+                }
+                .footer {
+                    text-align: center;
+                    color: #666;
+                    font-size: 0.9em;
+                    margin-top: 30px;
+                    padding-top: 20px;
+                    border-top: 1px solid #dee2e6;
+                }
+            </style>
+        </head>
+        <body>
+            <div class="header">
+                <h1>🚀 Newsletter Startup LATAM</h1>
+                <p>Análise do ecossistema de startups - última semana</p>
+                <p>Data: 30/09/2025</p>
+            </div>
+        
+            <div class="section">
+                <h2>📊 Resumo Executivo</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">12</div>
+                        <div class="stat-label">Startups Anteriores</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">15</div>
+                        <div class="stat-label">Startups Atuais</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" style="color: #28a745;">+4</div>
+                        <div class="stat-label">Novas Startups</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" style="color: #dc3545;">-1</div>
+                        <div class="stat-label">Startups Removidas</div>
+                    </div>
+                </div>
+            </div>
+        
+                <div class="section">
+                    <h2>🆕 Novas Startups no Ecossistema</h2>
+                    <ul class="startup-list">
+            
+                        <li class="startup-item">
+                            <div class="startup-name">TechStartup Nova</div>
+                            <div class="startup-details">
+                                <strong>VC:</strong> Kaszek Ventures | 
+                                <strong>Setor:</strong> Fintech | 
+                                <strong>Localização:</strong> São Paulo, Brasil
+                            </div>
+                        </li>
+                
+                        <li class="startup-item">
+                            <div class="startup-name">HealthTech Inovadora</div>
+                            <div class="startup-details">
+                                <strong>VC:</strong> Monashees | 
+                                <strong>Setor:</strong> Healthtech | 
+                                <strong>Localização:</strong> Rio de Janeiro, Brasil
+                            </div>
+                        </li>
+                
+                        <li class="startup-item">
+                            <div class="startup-name">EcoTech Solutions</div>
+                            <div class="startup-details">
+                                <strong>VC:</strong> Valor Capital Group | 
+                                <strong>Setor:</strong> CleanTech | 
+                                <strong>Localização:</strong> São Paulo, Brasil
+                            </div>
+                        </li>
+                
+                        <li class="startup-item">
+                            <div class="startup-name">DataFlow Analytics</div>
+                            <div class="startup-details">
+                                <strong>VC:</strong> Redpoint eventures | 
+                                <strong>Setor:</strong> Data & Analytics | 
+                                <strong>Localização:</strong> Belo Horizonte, Brasil
+                            </div>
+                        </li>
+                
+                    </ul>
+                </div>
+            
+                <div class="section">
+                    <h2>❌ Startups Removidas do Ecossistema</h2>
+                    <ul class="startup-list">
+            
+                        <li class="startup-item removed-startup">
+                            <div class="startup-name">Startup Antiga</div>
+                            <div class="startup-details">
+                                <strong>VC:</strong> VC Antigo | 
+                                <strong>Setor:</strong> E-commerce | 
+                                <strong>Localização:</strong> Brasília, Brasil
+                            </div>
+                        </li>
+                
+                    </ul>
+                </div>
+            
+                <div class="section">
+                    <h2>🔄 Startups com Alterações</h2>
+                    <ul class="startup-list">
+            
+                        <li class="startup-item changed-startup">
+                            <div class="startup-name">Nubank</div>
+                            <div class="startup-details">
+                
+                                <div class="change-item">
+                                    <span class="change-field">valuation:</span> 
+                                    "100B" → "150B"
+                                </div>
+                    
+                                <div class="change-item">
+                                    <span class="change-field">stage:</span> 
+                                    "Series A" → "Series B"
+                                </div>
+                    
+                            </div>
+                        </li>
+                
+                        <li class="startup-item changed-startup">
+                            <div class="startup-name">iFood</div>
+                            <div class="startup-details">
+                
+                                <div class="change-item">
+                                    <span class="change-field">valuation:</span> 
+                                    "50B" → "75B"
+                                </div>
+                    
+                                <div class="change-item">
+                                    <span class="change-field">sector:</span> 
+                                    "Food Delivery" → "FoodTech"
+                                </div>
+                    
+                            </div>
+                        </li>
+                
+                    </ul>
+                </div>
+            
+                <div class="section">
+                    <h2>🏭 Análise por Setor</h2>
+                    <div class="sector-vc-grid">
+                        <div>
+            
+                            <div class="analysis-item">
+                                <strong>Fintech:</strong> 5 → 7 
+                                <span class="positive-change">(+2)</span>
+                            </div>
+                
+                            <div class="analysis-item">
+                                <strong>Healthtech:</strong> 2 → 3 
+                                <span class="positive-change">(+1)</span>
+                            </div>
+                
+                            <div class="analysis-item">
+                                <strong>E-commerce:</strong> 3 → 2 
+                                <span class="negative-change">(-1)</span>
+                            </div>
+                
+                            <div class="analysis-item">
+                                <strong>CleanTech:</strong> 0 → 1 
+                                <span class="positive-change">(+1)</span>
+                            </div>
+                
+                            <div class="analysis-item">
+                                <strong>Data & Analytics:</strong> 1 → 2 
+                                <span class="positive-change">(+1)</span>
+                            </div>
+                
+                        </div>
+            
+                        <div>
+                            <h3>💼 Análise por Venture Capital</h3>
+            
+                            <div class="analysis-item">
+                                <strong>Kaszek Ventures:</strong> 3 → 5 
+                                <span class="positive-change">(+2)</span>
+                            </div>
+                
+                            <div class="analysis-item">
+                                <strong>Monashees:</strong> 2 → 3 
+                                <span class="positive-change">(+1)</span>
+                            </div>
+                
+                            <div class="analysis-item">
+                                <strong>Valor Capital Group:</strong> 2 → 3 
+                                <span class="positive-change">(+1)</span>
+                            </div>
+                
+                            <div class="analysis-item">
+                                <strong>Redpoint eventures:</strong> 2 → 3 
+                                <span class="positive-change">(+1)</span>
+                            </div>
+                
+                            <div class="analysis-item">
+                                <strong>VC Antigo:</strong> 1 → 0 
+                                <span class="negative-change">(-1)</span>
+                            </div>
+                
+                        </div>
+                    </div>
+                </div>
+            
+            <div class="footer">
+                <p>Newsletter gerada automaticamente pelo sistema de análise de startups LATAM</p>
+                <p>Data de geração: 30/09/2025</p>
+            </div>
+        </body>
+        </html>
+        
